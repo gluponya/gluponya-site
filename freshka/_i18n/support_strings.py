@@ -3,12 +3,12 @@ The support page's texts, keyed by the Ukrainian text exactly as it stands in
 freshka/support/index.html. Same rules as strings.py; phrases the two pages
 share (Фрешка, Підтримка, the footer links) come from strings.py.
 
-The app itself speaks Ukrainian and English only, so the names of its screens
-and buttons are given in English in every language.
+The names of the app's screens and buttons are the app's own, taken from its
+catalogues (src/i18n/messages.<lang>.ts in the app repo).
 The app is on the App Store only, so the translations do not mention Google Play.
 """
 
-# uk: (en, de, es, pt, vi, tr, fr, it, pl, nl)
+# uk: (en, de, es, pt, vi, tr, fr, it, pl, nl, sv, nb, da, fi); the last four come from extra/<lang>.json
 S = {
     "Підтримка Фрешки: як написати нам, що робити, якщо щось не працює, як видалити акаунт": (
         "Freshka support: how to write to us, what to do if something does not work, how to delete your account",
@@ -62,11 +62,11 @@ S = {
     ),
     "Написати на пошту": ("Send an email", "E-Mail schreiben", "Escribir un correo", "Enviar e-mail", "Gửi email", "E-posta gönder", "Envoyer un e-mail", "Scrivi un’email", "Napisz maila", "Stuur een e-mail"),
     "Як написати нам": ("How to write to us", "So schreibst du uns", "Cómo escribirnos", "Como escrever para nós", "Cách viết cho chúng tôi", "Bize nasıl yazılır", "Comment nous écrire", "Come scriverci", "Jak do nas napisać", "Zo schrijf je ons"),
-    "<b>Налаштування</b>": ("<b>Settings</b>",) * 10,
-    "<b>Я</b>": ("<b>Me</b>",) * 10,
-    "<b>Написати нам</b>": ("<b>Write to us</b>",) * 10,
-    "<b>Повторити</b>": ("<b>Try again</b>",) * 10,
-    "<b>Видалити акаунт</b>": ("<b>Delete the account</b>",) * 10,
+    "<b>Налаштування</b>": ("<b>Settings</b>", "<b>Einstellungen</b>", "<b>Ajustes</b>", "<b>Ajustes</b>", "<b>Cài đặt</b>", "<b>Ayarlar</b>", "<b>Réglages</b>", "<b>Impostazioni</b>", "<b>Ustawienia</b>", "<b>Instellingen</b>"),
+    "<b>Я</b>": ("<b>Me</b>", "<b>Ich</b>", "<b>Yo</b>", "<b>Eu</b>", "<b>Tôi</b>", "<b>Ben</b>", "<b>Moi</b>", "<b>Io</b>", "<b>Ja</b>", "<b>Ik</b>"),
+    "<b>Написати нам</b>": ("<b>Contact us</b>", "<b>Uns schreiben</b>", "<b>Escríbenos</b>", "<b>Fale com a gente</b>", "<b>Liên hệ</b>", "<b>Bize yaz</b>", "<b>Nous écrire</b>", "<b>Contattaci</b>", "<b>Napisz do nas</b>", "<b>Schrijf ons</b>"),
+    "<b>Повторити</b>": ("<b>Try again</b>", "<b>Erneut versuchen</b>", "<b>Reintentar</b>", "<b>Tentar de novo</b>", "<b>Thử lại</b>", "<b>Tekrar dene</b>", "<b>Réessayer</b>", "<b>Riprovare</b>", "<b>Spróbuj ponownie</b>", "<b>Opnieuw proberen</b>"),
+    "<b>Видалити акаунт</b>": ("<b>Delete the account</b>", "<b>Konto löschen</b>", "<b>Eliminar la cuenta</b>", "<b>Apagar a conta</b>", "<b>Xoá tài khoản</b>", "<b>Hesabı sil</b>", "<b>Supprimer le compte</b>", "<b>Eliminare l’account</b>", "<b>Usuń konto</b>", "<b>Account verwijderen</b>"),
     "Там можна додати скриншот і, якщо хочеш, дані телефона, вони допомагають знайти причину. Відповідь прийде на пошту акаунта або на ту, яку ти вкажеш.": (
         "There you can add a screenshot and, if you like, your phone details, which help us find the cause. The reply comes to your account email or to the one you give.",
         "Dort kannst du einen Screenshot und, wenn du magst, die Daten deines Handys anhängen, sie helfen bei der Suche nach der Ursache. Die Antwort kommt an die E-Mail-Adresse deines Kontos oder an die, die du angibst.",
@@ -136,15 +136,15 @@ S = {
     ),
     "Підписку продає магазин додатків, тож скасовується вона там же: у налаштуваннях Apple ID або Google Play, розділ «Підписки». У Фрешці це рядок «Підписка» у вкладці «Я», він веде на ту саму сторінку магазину.": (
         "The App Store sells the subscription, so it is cancelled there too: in your Apple ID settings, under Subscriptions. In Freshka it is the “Subscription” row in the “Me” tab, which leads to the same store page.",
-        "Das Abo verkauft der App Store, also wird es auch dort gekündigt: in den Einstellungen deiner Apple-ID unter „Abonnements“. In Freshka ist es die Zeile “Subscription” im Tab “Me”, sie führt auf dieselbe Seite im Store.",
-        "La suscripción la vende el App Store, así que se cancela ahí mismo: en los ajustes de tu Apple ID, en «Suscripciones». En Freshka es la fila “Subscription” de la pestaña “Me”, que lleva a esa misma página de la tienda.",
-        "A assinatura é vendida pela App Store, então é lá que se cancela: nos ajustes do seu Apple ID, em “Assinaturas”. No Freshka é a linha “Subscription” na aba “Me”, que leva à mesma página da loja.",
-        "Gói đăng ký do App Store bán nên cũng hủy ở đó: trong phần cài đặt Apple ID, mục “Đăng ký”. Trong Freshka, đó là dòng “Subscription” ở thẻ “Me”, dẫn tới chính trang đó của cửa hàng.",
-        "Aboneliği App Store satar, bu yüzden iptali de oradan yapılır: Apple Kimliği ayarlarında, “Abonelikler” bölümünde. Freshka’da bu, “Me” sekmesindeki “Subscription” satırıdır ve mağazadaki aynı sayfaya götürür.",
-        "C’est l’App Store qui vend l’abonnement, c’est donc aussi là qu’on le résilie : dans les réglages de ton compte Apple, rubrique « Abonnements ». Dans Freshka, c’est la ligne « Subscription » de l’onglet « Me », qui mène à la même page de l’App Store.",
-        "L’abbonamento lo vende l’App Store, quindi si disdice lì: nelle impostazioni del tuo ID Apple, alla voce Abbonamenti. In Freshka è la riga “Subscription” nella scheda “Me”, che porta alla stessa pagina dello store.",
-        "Subskrypcję sprzedaje App Store, więc tam też się ją anuluje: w ustawieniach Apple ID, w sekcji „Subskrypcje”. W aplikacji Freshka to wiersz “Subscription” w karcie “Me”, który prowadzi do tej samej strony sklepu.",
-        "De App Store verkoopt het abonnement, dus daar zeg je het ook op: in de instellingen van je Apple ID, onder Abonnementen. In Freshka is dat de regel “Subscription” op het tabblad “Me”, die naar dezelfde pagina in de store leidt.",
+        "Das Abo verkauft der App Store, also wird es auch dort gekündigt: in den Einstellungen deiner Apple-ID unter „Abonnements“. In Freshka ist es die Zeile “Abo” im Tab “Ich”, sie führt auf dieselbe Seite im Store.",
+        "La suscripción la vende el App Store, así que se cancela ahí mismo: en los ajustes de tu Apple ID, en «Suscripciones». En Freshka es la fila “Suscripción” de la pestaña “Yo”, que lleva a esa misma página de la tienda.",
+        "A assinatura é vendida pela App Store, então é lá que se cancela: nos ajustes do seu Apple ID, em “Assinaturas”. No Freshka é a linha “Assinatura” na aba “Eu”, que leva à mesma página da loja.",
+        "Gói đăng ký do App Store bán nên cũng hủy ở đó: trong phần cài đặt Apple ID, mục “Đăng ký”. Trong Freshka, đó là dòng “Gói đăng ký” ở thẻ “Tôi”, dẫn tới chính trang đó của cửa hàng.",
+        "Aboneliği App Store satar, bu yüzden iptali de oradan yapılır: Apple Kimliği ayarlarında, “Abonelikler” bölümünde. Freshka’da bu, “Ben” sekmesindeki “Abonelik” satırıdır ve mağazadaki aynı sayfaya götürür.",
+        "C’est l’App Store qui vend l’abonnement, c’est donc aussi là qu’on le résilie : dans les réglages de ton compte Apple, rubrique « Abonnements ». Dans Freshka, c’est la ligne « Abonnement » de l’onglet « Moi », qui mène à la même page de l’App Store.",
+        "L’abbonamento lo vende l’App Store, quindi si disdice lì: nelle impostazioni del tuo ID Apple, alla voce Abbonamenti. In Freshka è la riga “Abbonamento” nella scheda “Io”, che porta alla stessa pagina dello store.",
+        "Subskrypcję sprzedaje App Store, więc tam też się ją anuluje: w ustawieniach Apple ID, w sekcji „Subskrypcje”. W aplikacji Freshka to wiersz “Subskrypcja” w karcie “Ja”, który prowadzi do tej samej strony sklepu.",
+        "De App Store verkoopt het abonnement, dus daar zeg je het ook op: in de instellingen van je Apple ID, onder Abonnementen. In Freshka is dat de regel “Abonnement” op het tabblad “Ik”, die naar dezelfde pagina in de store leidt.",
     ),
     "Куплене привʼязане до акаунта Фрешки і переходить на новий телефон разом з ним.": (
         "What you bought is tied to your Freshka account and moves to a new phone along with it.",
@@ -190,3 +190,8 @@ S = {
         "Kom je niet in de app, mail ons dan vanaf het adres van je account, dan verwijderen we het met de hand.",
     ),
 }
+
+
+from strings import extend  # noqa: E402
+
+extend(S, "S")

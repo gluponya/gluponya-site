@@ -10,7 +10,7 @@ Rules for a translation: no ASCII quotes or apostrophes (the phrases also sit
 inside HTML attributes and JS strings), so write ’ and “ ”.
 """
 
-LANGS = ("en", "de", "es", "pt", "vi", "tr", "fr", "it", "pl", "nl")
+LANGS = ("en", "de", "es", "pt", "vi", "tr", "fr", "it", "pl", "nl", "sv", "nb", "da", "fi")
 
 # name in its own language, og:locale, Trustpilot locale
 META = {
@@ -25,6 +25,10 @@ META = {
     "it": ("Italiano", "it_IT", "it-IT"),
     "pl": ("Polski", "pl_PL", "pl-PL"),
     "nl": ("Nederlands", "nl_NL", "nl-NL"),
+    "sv": ("Svenska", "sv_SE", "sv-SE"),
+    "nb": ("Norsk", "nb_NO", "nb-NO"),
+    "da": ("Dansk", "da_DK", "da-DK"),
+    "fi": ("Suomi", "fi_FI", "fi-FI"),
 }
 
 # <title> of the landing: the App Store name of the app in each language (60 characters at most)
@@ -40,6 +44,10 @@ TITLE = {
     "it": "Freshka: frigo e scadenze degli alimenti",
     "pl": "Freshka: lodówka i terminy ważności",
     "nl": "Freshka: koelkast en houdbaarheid",
+    "sv": "Freshka: kylskåp och bäst före-datum",
+    "nb": "Freshka: kjøleskap og utløpsdato",
+    "da": "Freshka: køleskab og holdbarhed",
+    "fi": "Freshka: jääkaappi ja päiväykset",
 }
 
 # The link-preview picture's headline, two lines, the accent between asterisks.
@@ -55,9 +63,13 @@ OG_HEADLINE = {
     "it": ["Un frigo", "*che si vede*"],
     "pl": ["Lodówka,", "*którą widać*"],
     "nl": ["Een koelkast", "*die je ziet*"],
+    "sv": ["Ett kylskåp", "*du kan se*"],
+    "nb": ["Et kjøleskap", "*du kan se*"],
+    "da": ["Et køleskab,", "*du kan se*"],
+    "fi": ["Jääkaappi,", "*jonka näet*"],
 }
 
-# uk: (en, de, es, pt, vi, tr, fr, it, pl, nl)
+# uk: (en, de, es, pt, vi, tr, fr, it, pl, nl, sv, nb, da, fi); the last four come from extra/<lang>.json, see the end of the file
 T = {
     # head
     "Фрешка: додаток для обліку продуктів і термінів придатності. Холодильник як картинка, ШІ читає чек і штрихкод, увечері нагадує, що зʼїсти першим": (
@@ -439,3 +451,24 @@ T = {
     "Умови": ("Terms", "Bedingungen", "Términos", "Termos", "Điều khoản", "Koşullar", "Conditions", "Condizioni", "Regulamin", "Voorwaarden"),
     "Зроблено в Глупоні": ("Made by Gluponya", "Gemacht von Gluponya", "Hecho por Gluponya", "Feito pela Gluponya", "Do Gluponya thực hiện", "Gluponya yapımı", "Créé par Gluponya", "Fatto da Gluponya", "Stworzone przez Gluponya", "Gemaakt door Gluponya"),
 }
+
+
+# sv, nb, da, fi live in extra/<lang>.json ({"T": {uk phrase: text}, "S": {...}}); a missing phrase stops the build
+EXTRA = ("sv", "nb", "da", "fi")
+
+
+def extend(table, part):
+    import json
+    from pathlib import Path
+    files = {lang: json.loads((Path(__file__).resolve().parent / "extra" / f"{lang}.json").read_text(encoding="utf-8")) for lang in EXTRA}
+    for uk, row in table.items():
+        if len(row) == 10 and len(set(row)) == 1 and row[0] in ("Freshka", "Gluponya"):
+            table[uk] = row + (row[0],) * 4
+            continue
+        missing = [lang for lang in EXTRA if uk not in files[lang][part]]
+        if missing:
+            raise SystemExit(f"{part}: no {missing} text for {uk!r}")
+        table[uk] = row + tuple(files[lang][part][uk] for lang in EXTRA)
+
+
+extend(T, "T")

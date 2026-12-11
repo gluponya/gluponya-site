@@ -20,7 +20,7 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 FRESHKA = HERE.parent
 PAGES = ("privacy", "terms")
-LANGS = ("de", "es", "pt", "vi", "tr", "fr", "it", "pl", "nl")  # en is the page's own second language
+LANGS = ("de", "es", "pt", "vi", "tr", "fr", "it", "pl", "nl", "sv", "nb", "da", "fi")  # en is the page's own second language
 
 # what the head and the labels say in Ukrainian only
 HEAD = {
@@ -56,7 +56,7 @@ def alternates(path, langs, default):
 
 
 def head_links(name):
-    """Privacy and terms: Ukrainian page (it holds English behind #en) and the nine translations.
+    """Privacy and terms: Ukrainian page (it holds English behind #en) and the translations.
     No hreflang="en": a fragment address does not work there."""
     return alternates(f"{name}/", ("uk",) + LANGS, "uk")
 

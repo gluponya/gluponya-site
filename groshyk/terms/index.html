@@ -23,34 +23,38 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Unbounded:wght@800&display=swap&subset=cyrillic" rel="stylesheet">
 <link rel="stylesheet" href="/groshyk/_doc.css">
-<script>(function(){var h=location.hash,n=(navigator.language||"").toLowerCase();if(h==="#ru"||(!h&&n.indexOf("ru")===0))document.documentElement.setAttribute("data-lang","ru")})()</script>
+<script>(function(){var h=location.hash,n=(navigator.language||"").toLowerCase(),l=h.indexOf("#ru")===0?"ru":h.indexOf("#en")===0?"en":h?"":n.indexOf("ru")===0?"ru":n.indexOf("en")===0?"en":"";if(l)document.documentElement.setAttribute("data-lang",l)})()</script>
 </head>
 <body>
 <div class="wrap">
   <nav class="nav">
-    <a class="brand" href="/groshyk/privacy/"><img src="/groshyk/img/icon.png" alt="">Грошик</a>
+    <a class="brand" href="/groshyk/privacy/"><img src="/groshyk/img/icon.png" alt=""><span lang="uk">Грошик</span><span lang="ru">Грошик</span><span lang="en">Groshyk</span></a>
     <div class="links">
-      <a href="/groshyk/support/"><span lang="uk">Підтримка</span><span lang="ru">Поддержка</span></a>
-      <a href="/groshyk/privacy/"><span lang="uk">Конфіденційність</span><span lang="ru">Конфиденциальность</span></a>
+      <a href="/groshyk/support/"><span lang="uk">Підтримка</span><span lang="ru">Поддержка</span><span lang="en">Support</span></a>
+      <a href="/groshyk/privacy/"><span lang="uk">Конфіденційність</span><span lang="ru">Конфиденциальность</span><span lang="en">Privacy</span></a>
       <a href="/">Глупоня</a>
     </div>
   </nav>
 
   <header class="hero">
-    <span class="tag"><span lang="uk">Умови користування</span><span lang="ru">Условия использования</span></span>
+    <span class="tag"><span lang="uk">Умови користування</span><span lang="ru">Условия использования</span><span lang="en">Terms of Use</span></span>
     <div class="seg" role="group" aria-label="Мова">
       <button type="button" class="on" data-set-lang="uk">Українською</button>
       <button type="button" data-set-lang="ru">Русский</button>
+      <button type="button" data-set-lang="en">English</button>
     </div>
     <h1 lang="uk">Облік безкоштовний, рішення за тобою</h1>
     <h1 lang="ru">Учёт бесплатный, решения за тобой</h1>
+    <h1 lang="en">Budgeting is free, decisions are yours</h1>
     <p class="lead" lang="uk">Грошик рахує бюджет за тими числами, які ти вносиш. Рішення про гроші завжди за тобою. Основне безкоштовне, Грошик плюс це підписка через Apple</p>
     <p class="lead" lang="ru">Грошик считает бюджет по тем числам, которые ты вносишь. Решения о деньгах всегда за тобой. Основное бесплатно, Грошик плюс это подписка через Apple</p>
+    <p class="lead" lang="en">Groshyk works out your budget from the numbers you enter. Decisions about money are always yours. The basics are free, Groshyk Plus is a subscription through Apple</p>
     <p class="date" lang="uk">Грошик для iPhone. Чинні з 12 грудня 2026 року</p>
     <p class="date" lang="ru">Грошик для iPhone. Действуют с 12 декабря 2026 года</p>
+    <p class="date" lang="en">Groshyk for iPhone. Effective from [publication date]</p>
     <div class="actions">
-      <a class="btn" href="/groshyk/privacy/"><span lang="uk">Конфіденційність</span><span lang="ru">Конфиденциальность</span></a>
-      <a class="btn" href="/groshyk/support/"><span lang="uk">Підтримка</span><span lang="ru">Поддержка</span></a>
+      <a class="btn" href="/groshyk/privacy/"><span lang="uk">Конфіденційність</span><span lang="ru">Конфиденциальность</span><span lang="en">Privacy</span></a>
+      <a class="btn" href="/groshyk/support/"><span lang="uk">Підтримка</span><span lang="ru">Поддержка</span><span lang="en">Support</span></a>
     </div>
   </header>
 
@@ -162,11 +166,68 @@
     </section>
   </article>
 
+  <article class="doc" lang="en">
+    <section id="en-who">
+      <h2>1. Who we are</h2>
+      <p>Groshyk is developed by Anna Abramenko, Ukraine, who is the seller on the App Store. The data controller is Vladyslav Baida, a sole proprietor (FOP) in Ukraine. Contact: <a href="mailto:hello@gluponya.tv">hello@gluponya.tv</a>. These terms apply together with <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Apple’s standard licence agreement for App Store apps</a>. If the two differ, Apple’s agreement applies to what Apple is responsible for.</p>
+    </section>
+
+    <section id="en-plus">
+      <h2>2. What is free and what is Groshyk Plus</h2>
+      <p>Budgeting in Groshyk is free and has no ads. Groshyk Plus is an optional monthly subscription that adds AI parsing of screenshots, receipt photos and phrases, plus full analytics.</p>
+      <ul>
+        <li>The price is shown in the App Store before you buy and includes the taxes your country requires.</li>
+        <li>If you have not used a trial before, the first 7 days are free. Payment is charged to your Apple Account when the trial ends.</li>
+        <li>The subscription renews every month unless you cancel it at least 24 hours before the end of the current period. Your Apple Account is charged for the renewal within 24 hours before the period ends. You can manage or cancel it in your Apple Account settings.</li>
+        <li>When you cancel, Plus stays active until the end of the period you paid for.</li>
+        <li>Refunds are handled by Apple under its rules. Your statutory rights as a consumer, including any right of withdrawal in your country, are not affected.</li>
+        <li>If the price goes up, Apple will tell you in advance and, where the law requires, ask for your consent first.</li>
+      </ul>
+      <p>AI parsing has a monthly limit of requests, which is shown in the app.</p>
+    </section>
+
+    <section id="en-use">
+      <h2>3. How you may use Groshyk</h2>
+      <p>You may use Groshyk for your own or your family’s budget. Please do not copy, sell, reverse engineer or modify the app, or present it as your own.</p>
+    </section>
+
+    <section id="en-advice">
+      <h2>4. Not financial advice</h2>
+      <p>Groshyk is a tool for keeping track of money. Its numbers depend on what you enter. It is not financial, tax or credit advice. Check tax amounts and credit card interest with official sources or an accountant.</p>
+      <p>AI parsing can make mistakes. Check the expenses it adds before you rely on them.</p>
+    </section>
+
+    <section id="en-data">
+      <h2>5. Your data and backups</h2>
+      <p>Your data is stored only on your iPhone. If you lose the phone or delete the app without a backup, the data cannot be restored. Backups are files you save yourself, and they are not encrypted. The <a href="/groshyk/privacy/#en">Privacy Policy</a> explains how data is handled.</p>
+    </section>
+
+    <section id="en-works">
+      <h2>6. How the app works</h2>
+      <p>We work to keep Groshyk accurate and available, but reminders, Apple Pay recording through Shortcuts and AI parsing depend on iOS, Apple and third-party services and may sometimes be late or fail. If you live in the EU or the UK, you keep all your statutory rights when digital content does not work as described.</p>
+    </section>
+
+    <section id="en-liability">
+      <h2>7. Liability</h2>
+      <p>To the extent the law allows, we are not liable for indirect losses or for decisions you make based on amounts you entered or AI results you did not check. Nothing in these terms limits liability that cannot be limited by law, such as for intent, gross negligence or harm to life and health.</p>
+    </section>
+
+    <section id="en-law">
+      <h2>8. Law and disputes</h2>
+      <p>These terms are governed by the law of Ukraine. If you are a consumer, you also keep the protection of the mandatory law of the country where you live, and you can go to the courts there. Please write to us first at <a href="mailto:hello@gluponya.tv">hello@gluponya.tv</a>, and we will try to sort it out.</p>
+    </section>
+
+    <section id="en-changes">
+      <h2>9. Changes</h2>
+      <p>We will publish a new version on this page with a new date. We will tell you in the app about important changes.</p>
+    </section>
+  </article>
+
   <footer class="foot-nav">
-    <a class="brand" href="/groshyk/privacy/"><img src="/groshyk/img/icon.png" alt="">Грошик</a>
+    <a class="brand" href="/groshyk/privacy/"><img src="/groshyk/img/icon.png" alt=""><span lang="uk">Грошик</span><span lang="ru">Грошик</span><span lang="en">Groshyk</span></a>
     <div class="row">
-      <a href="/groshyk/support/"><span lang="uk">Підтримка</span><span lang="ru">Поддержка</span></a>
-      <a href="/groshyk/privacy/"><span lang="uk">Конфіденційність</span><span lang="ru">Конфиденциальность</span></a>
+      <a href="/groshyk/support/"><span lang="uk">Підтримка</span><span lang="ru">Поддержка</span><span lang="en">Support</span></a>
+      <a href="/groshyk/privacy/"><span lang="uk">Конфіденційність</span><span lang="ru">Конфиденциальность</span><span lang="en">Privacy</span></a>
       <a href="/">Глупоня</a>
       <a href="mailto:hello@gluponya.tv">hello@gluponya.tv</a>
     </div>

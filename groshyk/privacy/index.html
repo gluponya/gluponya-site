@@ -23,51 +23,67 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Unbounded:wght@800&display=swap&subset=cyrillic" rel="stylesheet">
 <link rel="stylesheet" href="/groshyk/_doc.css">
-<script>(function(){var h=location.hash,n=(navigator.language||"").toLowerCase();if(h==="#ru"||(!h&&n.indexOf("ru")===0))document.documentElement.setAttribute("data-lang","ru")})()</script>
+<script>(function(){var h=location.hash,n=(navigator.language||"").toLowerCase(),l=h.indexOf("#ru")===0?"ru":h.indexOf("#en")===0?"en":h?"":n.indexOf("ru")===0?"ru":n.indexOf("en")===0?"en":"";if(l)document.documentElement.setAttribute("data-lang",l)})()</script>
 </head>
 <body>
 <div class="wrap">
   <nav class="nav">
-    <a class="brand" href="/groshyk/privacy/"><img src="/groshyk/img/icon.png" alt="">Грошик</a>
+    <a class="brand" href="/groshyk/privacy/"><img src="/groshyk/img/icon.png" alt=""><span lang="uk">Грошик</span><span lang="ru">Грошик</span><span lang="en">Groshyk</span></a>
     <div class="links">
-      <a href="/groshyk/support/"><span lang="uk">Підтримка</span><span lang="ru">Поддержка</span></a>
-      <a href="/groshyk/terms/"><span lang="uk">Умови</span><span lang="ru">Условия</span></a>
+      <a href="/groshyk/support/"><span lang="uk">Підтримка</span><span lang="ru">Поддержка</span><span lang="en">Support</span></a>
+      <a href="/groshyk/terms/"><span lang="uk">Умови</span><span lang="ru">Условия</span><span lang="en">Terms</span></a>
       <a href="/">Глупоня</a>
     </div>
   </nav>
 
   <header class="hero">
-    <span class="tag"><span lang="uk">Політика конфіденційності</span><span lang="ru">Политика конфиденциальности</span></span>
+    <span class="tag"><span lang="uk">Політика конфіденційності</span><span lang="ru">Политика конфиденциальности</span><span lang="en">Privacy Policy</span></span>
     <div class="seg" role="group" aria-label="Мова">
       <button type="button" class="on" data-set-lang="uk">Українською</button>
       <button type="button" data-set-lang="ru">Русский</button>
+      <button type="button" data-set-lang="en">English</button>
     </div>
     <h1 lang="uk">Де лежать твої дані</h1>
     <h1 lang="ru">Где лежат твои данные</h1>
+    <h1 lang="en">Where your data lives</h1>
     <p class="lead" lang="uk">Без банку все, що ти вносиш, зберігається лише на твоєму iPhone. Якщо підключиш Монобанк, дані переїдуть на наш сервер у зашифрованому вигляді: так витрати з карток приходять самі, а на новому телефоні все повертається</p>
     <p class="lead" lang="ru">Без банка всё, что ты вносишь, хранится только на твоём iPhone. Если подключишь Монобанк, данные переедут на наш сервер в зашифрованном виде: так траты с карт приходят сами, а на новом телефоне всё возвращается</p>
+    <p class="lead" lang="en">Everything you enter stays on your iPhone. Only if you use AI parsing in Groshyk Plus, and only after you agree, the screenshot, photo or text you choose goes to an AI service</p>
     <p class="date" lang="uk">Грошик для iPhone. Чинна з 12 грудня 2026 року</p>
     <p class="date" lang="ru">Грошик для iPhone. Действует с 12 декабря 2026 года</p>
+    <p class="date" lang="en">Groshyk for iPhone. Effective from [publication date]</p>
     <div class="actions">
-      <a class="btn" href="#full"><span lang="uk">Повний текст</span><span lang="ru">Полный текст</span></a>
-      <a class="btn" href="/groshyk/terms/"><span lang="uk">Умови</span><span lang="ru">Условия</span></a>
+      <a class="btn" href="#full"><span lang="uk">Повний текст</span><span lang="ru">Полный текст</span><span lang="en">Full text</span></a>
+      <a class="btn" href="/groshyk/terms/"><span lang="uk">Умови</span><span lang="ru">Условия</span><span lang="en">Terms</span></a>
     </div>
   </header>
 
   <section class="glance" aria-label="Коротко">
-    <div class="card phone">
+    <div class="card phone" lang="en">
+      <h3>On your iPhone</h3>
+      <div class="list"><span class="chip">expenses</span><span class="chip">categories and limits</span><span class="chip">payday and plan</span><span class="chip">goals and purchases</span><span class="chip">regular payments</span><span class="chip">settings</span></div>
+    </div>
+    <div class="card" lang="en">
+      <h3>AI parsing in Plus, if you agree</h3>
+      <div class="list"><span class="chip">the screenshot, photo or text you chose</span><span class="chip">your category names</span><span class="chip">a request counter for 40 days</span></div>
+    </div>
+    <div class="card never" lang="en">
+      <h3>Never</h3>
+      <div class="list"><span class="chip">analytics</span><span class="chip">ads</span><span class="chip">tracking</span><span class="chip">selling data</span><span class="chip">account</span></div>
+    </div>
+    <div class="card phone not-en">
       <h3 lang="uk">Без банку: лише на телефоні</h3>
       <h3 lang="ru">Без банка: только на телефоне</h3>
       <div class="list" lang="uk"><span class="chip">витрати</span><span class="chip">категорії й ліміти</span><span class="chip">зарплата й план</span><span class="chip">цілі й покупки</span><span class="chip">регулярні платежі</span><span class="chip">налаштування</span></div>
       <div class="list" lang="ru"><span class="chip">траты</span><span class="chip">категории и лимиты</span><span class="chip">зарплата и план</span><span class="chip">цели и покупки</span><span class="chip">регулярные платежи</span><span class="chip">настройки</span></div>
     </div>
-    <div class="card">
+    <div class="card not-en">
       <h3 lang="uk">З Монобанком: на сервері</h3>
       <h3 lang="ru">С Монобанком: на сервере</h3>
       <div class="list" lang="uk"><span class="chip">операції за 120 днів</span><span class="chip">залишки на картках</span><span class="chip">план, ліміти й цілі</span><span class="chip">підсумки періодів</span><span class="chip">доступ лише на читання</span></div>
       <div class="list" lang="ru"><span class="chip">операции за 120 дней</span><span class="chip">остатки на картах</span><span class="chip">план, лимиты и цели</span><span class="chip">итоги периодов</span><span class="chip">доступ только на чтение</span></div>
     </div>
-    <div class="card never">
+    <div class="card never not-en">
       <h3 lang="uk">Немає</h3>
       <h3 lang="ru">Нет</h3>
       <div class="list" lang="uk"><span class="chip">аналітика</span><span class="chip">реклама</span><span class="chip">трекінг</span><span class="chip">продаж даних</span><span class="chip">перекази грошей</span></div>
@@ -78,8 +94,10 @@
   <div class="full-head" id="full">
     <h2 lang="uk">Повний текст політики</h2>
     <h2 lang="ru">Полный текст политики</h2>
+    <h2 lang="en">Full privacy policy</h2>
     <span class="tiny" lang="uk">Чинна з 12 грудня 2026 року</span>
     <span class="tiny" lang="ru">Действует с 12 декабря 2026 года</span>
+    <span class="tiny" lang="en">Effective from [publication date]</span>
   </div>
 
   <nav class="toc card" lang="uk">
@@ -103,6 +121,24 @@
       <li><a href="#kids">Діти</a></li>
       <li><a href="#changes">Зміни</a></li>
       <li><a href="#contact">Контакт</a></li>
+    </ol>
+  </nav>
+
+  <nav class="toc card" lang="en">
+    <b>Contents</b>
+    <ol>
+      <li><a href="#en-who">Who is responsible</a></li>
+      <li><a href="#en-short">The short version</a></li>
+      <li><a href="#en-device">Data that stays on your device</a></li>
+      <li><a href="#en-ai">AI parsing in Groshyk Plus</a></li>
+      <li><a href="#en-purchases">Purchases</a></li>
+      <li><a href="#en-basis">Why we process data</a></li>
+      <li><a href="#en-recipients">Who receives data</a></li>
+      <li><a href="#en-transfers">Transfers outside the EU</a></li>
+      <li><a href="#en-retention">How long data is kept</a></li>
+      <li><a href="#en-rights">Your rights</a></li>
+      <li><a href="#en-kids">Children</a></li>
+      <li><a href="#en-changes">Changes</a></li>
     </ol>
   </nav>
 
@@ -420,11 +456,111 @@
     </section>
   </article>
 
+  <article class="doc" lang="en">
+    <section>
+      <p>This policy explains what data the Groshyk app for iPhone handles, where it is stored and how to delete it. It covers the App Store version without a bank connection. The Telegram version of Groshyk has its own policy.</p>
+    </section>
+
+    <section id="en-who">
+      <h2>1. Who is responsible</h2>
+      <p>The data controller is Vladyslav Baida, a sole proprietor (FOP) registered in Ukraine <mark class="todo">[check the spelling against official documents]</mark>. Groshyk is published on the App Store by Anna Abramenko. For any privacy question, write to <a href="mailto:hello@gluponya.tv">hello@gluponya.tv</a>. We reply within one month at the latest, usually much sooner.</p>
+    </section>
+
+    <section id="en-short">
+      <h2>2. The short version</h2>
+      <ul>
+        <li>Your budget, expenses, plan and goals stay on your iPhone. There is no account.</li>
+        <li>No ads, no analytics, no tracking. We do not sell your data.</li>
+        <li>Only if you use AI parsing in Groshyk Plus, and only after you agree, the screenshot, photo or text you choose is sent to an AI service. Our server does not store it, but the AI provider may keep a log of the request.</li>
+        <li>“Delete everything” in Profile erases all your data on the phone.</li>
+      </ul>
+    </section>
+
+    <section id="en-device">
+      <h2>3. Data that stays on your device</h2>
+      <p>Everything you enter is stored only on your iPhone: expenses, income, the plan (paydays, limits, regular payments), goals, savings, debts and settings. We cannot see it and cannot restore it. When you delete the app, iOS deletes this data too. Your iPhone’s own iCloud or computer backup may still include it.</p>
+      <p>Bank statement files and screenshots from supported Ukrainian banks are read on the phone itself. They are not sent anywhere unless you choose AI parsing (section 4).</p>
+      <p>Reminders are off by default. When you turn them on, they are scheduled on the phone as local notifications.</p>
+      <p>Backup and table files are created only when you export them. They are not encrypted, so keep them somewhere safe. Loading a backup replaces the data on the phone.</p>
+      <p>Expenses added through Apple Pay and Shortcuts are passed by iOS to Groshyk on your phone. Groshyk does not read your Wallet.</p>
+    </section>
+
+    <section id="en-ai">
+      <h2>4. AI parsing in Groshyk Plus</h2>
+      <p>This feature works only with Groshyk Plus and only after you give consent on a separate screen. You can withdraw consent at any time in Profile, and AI parsing then stops.</p>
+      <p>When you use it, we send the one screenshot, photo or piece of text you chose, and the names of your categories, over an encrypted connection to our server. The server passes it to OpenRouter, which sends it to a Qwen model run by Alibaba Cloud. Only the recognised expenses come back to your phone.</p>
+      <ul>
+        <li>Our server does not store the image or the text.</li>
+        <li>OpenRouter is set to skip providers that use request data to train models.</li>
+        <li>Alibaba Cloud may keep request records under its own rules.</li>
+      </ul>
+      <p>To keep the monthly limit of AI requests, the server keeps a counter of how many requests a subscription has made. It is tied to a hashed purchase identifier, not to your name, and is deleted after 40 days.</p>
+    </section>
+
+    <section id="en-purchases">
+      <h2>5. Purchases</h2>
+      <p>Groshyk Plus is sold and billed by Apple. We do not receive your card details or your Apple Account. Groshyk checks Apple’s signed purchase record to know that Plus is active. When you use AI parsing, the app sends this record to our server, which uses the purchase identifier to count requests.</p>
+    </section>
+
+    <section id="en-basis">
+      <h2>6. Why we process data (legal basis)</h2>
+      <ul>
+        <li><b>AI parsing of a screenshot, photo or text:</b> to add the expenses you asked for. Legal basis: your consent, Art. 6(1)(a) GDPR.</li>
+        <li><b>Checking the Plus purchase and the request counter:</b> to provide the subscription you bought. Legal basis: contract, Art. 6(1)(b) GDPR.</li>
+        <li><b>Your IP address, which Cloudflare processes when a request reaches our server:</b> to deliver the request and protect the service. Legal basis: legitimate interests, Art. 6(1)(f) GDPR.</li>
+      </ul>
+      <p>A screenshot of a banking app can contain financial details. We process it only to read the expenses on it. You don’t have to give us any data: without it, AI parsing just doesn’t work. We make no automated decisions that have legal or similar effects on you.</p>
+    </section>
+
+    <section id="en-recipients">
+      <h2>7. Who receives data</h2>
+      <ul>
+        <li><b>Cloudflare:</b> our server. Worldwide, including the US.</li>
+        <li><b>OpenRouter:</b> routing AI requests. US.</li>
+        <li><b>Alibaba Cloud:</b> running the Qwen model. <mark class="todo">[check the region]</mark></li>
+        <li><b>Apple:</b> sales, subscriptions, App Store. Worldwide.</li>
+      </ul>
+      <p>Each of them handles data under its own privacy policy.</p>
+    </section>
+
+    <section id="en-transfers">
+      <h2>8. Transfers outside the EU</h2>
+      <p>We are based in Ukraine, and the services above work outside the European Economic Area. When data leaves the EEA, the transfer relies on the European Commission’s adequacy decisions, including the EU-US Data Privacy Framework where the recipient is certified, or on Standard Contractual Clauses. <mark class="todo">[check which mechanism each recipient uses]</mark></p>
+    </section>
+
+    <section id="en-retention">
+      <h2>9. How long data is kept</h2>
+      <ul>
+        <li>Data on your phone: until you delete it or delete the app.</li>
+        <li>Images and text for AI parsing: not stored on our server.</li>
+        <li>The AI request counter: 40 days.</li>
+        <li>Server logs: we do not keep them. <mark class="todo">[check in the Cloudflare dashboard that Workers Logs are off]</mark></li>
+      </ul>
+    </section>
+
+    <section id="en-rights">
+      <h2>10. Your rights</h2>
+      <p>You can ask us to give you a copy of your data, correct it, delete it, limit or object to its processing, or send it to you in a portable format. You can withdraw consent at any time, which does not affect processing done before. Most of your data is only on your phone, so you can see, export and delete it yourself in Profile.</p>
+      <p>If you live in the EU or the UK, you can complain to the data protection authority in your country. In Ukraine, you can complain to the Ukrainian Parliament Commissioner for Human Rights.</p>
+      <p>If you live in the US: we do not sell or share personal information for advertising.</p>
+    </section>
+
+    <section id="en-kids">
+      <h2>11. Children</h2>
+      <p>Groshyk is not meant for children under 13. In the EU, a child under 16 may need a parent’s consent to use AI parsing, depending on the country. <mark class="todo">[check the age]</mark></p>
+    </section>
+
+    <section id="en-changes">
+      <h2>12. Changes</h2>
+      <p>We will publish a new version on this page with a new date. We will tell you in the app about important changes.</p>
+    </section>
+  </article>
+
   <footer class="foot-nav">
-    <a class="brand" href="/groshyk/privacy/"><img src="/groshyk/img/icon.png" alt="">Грошик</a>
+    <a class="brand" href="/groshyk/privacy/"><img src="/groshyk/img/icon.png" alt=""><span lang="uk">Грошик</span><span lang="ru">Грошик</span><span lang="en">Groshyk</span></a>
     <div class="row">
-      <a href="/groshyk/support/"><span lang="uk">Підтримка</span><span lang="ru">Поддержка</span></a>
-      <a href="/groshyk/terms/"><span lang="uk">Умови</span><span lang="ru">Условия</span></a>
+      <a href="/groshyk/support/"><span lang="uk">Підтримка</span><span lang="ru">Поддержка</span><span lang="en">Support</span></a>
+      <a href="/groshyk/terms/"><span lang="uk">Умови</span><span lang="ru">Условия</span><span lang="en">Terms</span></a>
       <a href="/">Глупоня</a>
       <a href="mailto:hello@gluponya.tv">hello@gluponya.tv</a>
     </div>

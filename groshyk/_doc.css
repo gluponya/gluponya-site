@@ -31,6 +31,8 @@ p{margin:0}
 /* мова: дві версії тексту в розмітці */
 [data-lang="uk"] [lang="ru"]{display:none!important}
 [data-lang="ru"] [lang="uk"]{display:none!important}
+[data-lang="uk"] [lang="en"],[data-lang="ru"] [lang="en"]{display:none!important}
+[data-lang="en"] [lang="uk"],[data-lang="en"] [lang="ru"],[data-lang="en"] .not-en{display:none!important}
 .seg{display:inline-flex;border:var(--b);border-radius:99px;background:var(--card);box-shadow:3px 3px 0 var(--edge);overflow:hidden}
 .seg button{font:600 15px/1 "Onest",sans-serif;color:var(--fg);background:none;border:0;padding:10px 16px;cursor:pointer;min-height:40px}
 .seg button.on{background:var(--fg);color:var(--bg)}
@@ -97,3 +99,6 @@ p{margin:0}
 .foot-nav .row{display:flex;flex-wrap:wrap;gap:8px 18px;font-weight:600;font-size:15px}
 .foot-nav .row a{text-decoration:none}
 .foot-nav .row a:hover{text-decoration:underline}
+
+/* місця, які ще має перевірити юрист */
+mark.todo{background:var(--c5);color:var(--ink);border-radius:6px;padding:0 5px;font-weight:600}

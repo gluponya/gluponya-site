@@ -23,31 +23,34 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&family=Unbounded:wght@800&display=swap&subset=cyrillic" rel="stylesheet">
 <link rel="stylesheet" href="/groshyk/_doc.css">
-<script>(function(){var h=location.hash,n=(navigator.language||"").toLowerCase();if(h==="#ru"||(!h&&n.indexOf("ru")===0))document.documentElement.setAttribute("data-lang","ru")})()</script>
+<script>(function(){var h=location.hash,n=(navigator.language||"").toLowerCase(),l=h.indexOf("#ru")===0?"ru":h.indexOf("#en")===0?"en":h?"":n.indexOf("ru")===0?"ru":n.indexOf("en")===0?"en":"";if(l)document.documentElement.setAttribute("data-lang",l)})()</script>
 </head>
 <body>
 <div class="wrap">
   <nav class="nav">
-    <a class="brand" href="/groshyk/support/"><img src="/groshyk/img/icon.png" alt="">Грошик</a>
+    <a class="brand" href="/groshyk/support/"><img src="/groshyk/img/icon.png" alt=""><span lang="uk">Грошик</span><span lang="ru">Грошик</span><span lang="en">Groshyk</span></a>
     <div class="links">
-      <a href="/groshyk/privacy/"><span lang="uk">Конфіденційність</span><span lang="ru">Конфиденциальность</span></a>
-      <a href="/groshyk/terms/"><span lang="uk">Умови</span><span lang="ru">Условия</span></a>
+      <a href="/groshyk/privacy/"><span lang="uk">Конфіденційність</span><span lang="ru">Конфиденциальность</span><span lang="en">Privacy</span></a>
+      <a href="/groshyk/terms/"><span lang="uk">Умови</span><span lang="ru">Условия</span><span lang="en">Terms</span></a>
       <a href="/">Глупоня</a>
     </div>
   </nav>
 
   <header class="hero">
-    <span class="tag"><span lang="uk">Підтримка</span><span lang="ru">Поддержка</span></span>
+    <span class="tag"><span lang="uk">Підтримка</span><span lang="ru">Поддержка</span><span lang="en">Support</span></span>
     <div class="seg" role="group" aria-label="Мова">
       <button type="button" class="on" data-set-lang="uk">Українською</button>
       <button type="button" data-set-lang="ru">Русский</button>
+      <button type="button" data-set-lang="en">English</button>
     </div>
     <h1 lang="uk">Щось не так? Напиши</h1>
     <h1 lang="ru">Что-то не так? Напиши</h1>
+    <h1 lang="en">Something wrong? Write to us</h1>
     <p class="lead" lang="uk">Не працює, незрозуміло або хочеться, щоб було інакше. Відповідаємо на пошту, зазвичай протягом двох днів</p>
     <p class="lead" lang="ru">Не работает, непонятно или хочется, чтобы было иначе. Отвечаем на почту, обычно в течение двух дней</p>
+    <p class="lead" lang="en">Not working, unclear, or you’d like it to work differently. We reply by email, usually within two days</p>
     <div class="actions">
-      <a class="btn dark" href="mailto:hello@gluponya.tv?subject=%D0%93%D1%80%D0%BE%D1%88%D0%B8%D0%BA"><span lang="uk">Написати на пошту</span><span lang="ru">Написать на почту</span></a>
+      <a class="btn dark" href="mailto:hello@gluponya.tv?subject=%D0%93%D1%80%D0%BE%D1%88%D0%B8%D0%BA"><span lang="uk">Написати на пошту</span><span lang="ru">Написать на почту</span><span lang="en">Email us</span></a>
     </div>
     <a class="mail" href="mailto:hello@gluponya.tv">hello@gluponya.tv</a>
   </header>
@@ -148,11 +151,63 @@
     </div>
   </div>
 
+  <div class="topics" lang="en">
+    <div class="card topic">
+      <h2>How to reach us</h2>
+      <p>Email <a href="mailto:hello@gluponya.tv">hello@gluponya.tv</a>. Tell us what happened and which iPhone and iOS version you have. A screenshot helps a lot.</p>
+      <p class="soft">Please don’t send your backup file unless we ask for it.</p>
+    </div>
+
+    <div class="card topic">
+      <h2>Move to a new phone</h2>
+      <p>Your data is only on your old phone, so you move it with a backup file:</p>
+      <p><span class="path"><b>Profile</b><i>→</i><b>Data</b><i>→</i><b>Save backup</b></span></p>
+      <p>Save the file to Files or iCloud Drive, or AirDrop it to the new phone. Install Groshyk there and open:</p>
+      <p><span class="path"><b>Profile</b><i>→</i><b>Data</b><i>→</i><b>Load backup</b></span></p>
+      <p class="soft">The backup replaces everything already on the new phone. Turn reminders on again there: each phone asks for notification permission separately.</p>
+    </div>
+
+    <div class="card topic">
+      <h2>Reminders don’t arrive</h2>
+      <p>Check that reminders are on in the app:</p>
+      <p><span class="path"><b>Profile</b><i>→</i><b>Reminders</b></span></p>
+      <p>Then in iPhone Settings: Notifications → Groshyk, and allow notifications. Also check Focus and Do Not Disturb.</p>
+      <p class="soft">Reminders are scheduled two weeks ahead and refresh when you open Groshyk. If you don’t open the app for a long time, they stop. The evening reminder doesn’t come if you’ve already added an expense today.</p>
+    </div>
+
+    <div class="card topic">
+      <h2>Groshyk Plus</h2>
+      <p>Plus is a monthly subscription through Apple. To cancel it or see when it renews:</p>
+      <p><span class="path"><b>Profile</b><i>→</i><b>Manage subscription</b></span></p>
+      <p>You can also do this in iPhone Settings, under your name, then Subscriptions. On a new phone, tap “Restore purchases” in Profile.</p>
+      <p class="soft">Refunds are handled by Apple at reportaproblem.apple.com. To stop AI reading, withdraw consent in Profile, under “Groshyk Plus”.</p>
+    </div>
+
+    <div class="card topic">
+      <h2>Delete your data</h2>
+      <p><span class="path"><b>Profile</b><i>→</i><b>Data</b><i>→</i><b>Delete everything</b></span></p>
+      <p>This erases all Groshyk data on this phone and the scheduled reminders. Deleting the app erases it too. We have no copy on a server.</p>
+      <p class="soft">Delete saved backup files wherever you keep them.</p>
+    </div>
+
+    <div class="card topic">
+      <h2>Lost your phone or data</h2>
+      <p>Your data can only be restored from a backup file. We don’t have it.</p>
+      <p class="soft">So it’s worth saving a backup now and then. The date of the last one is shown next to the button.</p>
+    </div>
+
+    <div class="card topic">
+      <h2>Does Groshyk see my bank?</h2>
+      <p>No. Groshyk doesn’t connect to banks and can’t move money. You add expenses by hand, through Apple Pay with a Shortcut, or from a statement file of a supported Ukrainian bank.</p>
+      <p>With Groshyk Plus, AI reading adds expenses from a screenshot of any bank’s app, a receipt photo or a short phrase.</p>
+    </div>
+  </div>
+
   <footer class="foot-nav">
-    <a class="brand" href="/groshyk/support/"><img src="/groshyk/img/icon.png" alt="">Грошик</a>
+    <a class="brand" href="/groshyk/support/"><img src="/groshyk/img/icon.png" alt=""><span lang="uk">Грошик</span><span lang="ru">Грошик</span><span lang="en">Groshyk</span></a>
     <div class="row">
-      <a href="/groshyk/privacy/"><span lang="uk">Конфіденційність</span><span lang="ru">Конфиденциальность</span></a>
-      <a href="/groshyk/terms/"><span lang="uk">Умови</span><span lang="ru">Условия</span></a>
+      <a href="/groshyk/privacy/"><span lang="uk">Конфіденційність</span><span lang="ru">Конфиденциальность</span><span lang="en">Privacy</span></a>
+      <a href="/groshyk/terms/"><span lang="uk">Умови</span><span lang="ru">Условия</span><span lang="en">Terms</span></a>
       <a href="/">Глупоня</a>
       <a href="mailto:hello@gluponya.tv">hello@gluponya.tv</a>
     </div>

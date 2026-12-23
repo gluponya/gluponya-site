@@ -64,11 +64,11 @@
 | Пігулка, донат, главная | один `index.html` | правятся прямо в репозитории |
 | Грошик, старый адрес | `groshik/index.html`, `groshik/privacy/`, `support/`, `terms/` | редиректы `/groshik/` на `/groshyk/` (meta refresh и canonical на новый адрес); не удалять, на них могут вести старые ссылки; в sitemap их нет |
 
-## 6. Чего не хватает сейчас (16.11.2026)
+## 6. Чего не хватает сейчас (23.12.2026)
 
 | Страница | Нет |
 |---|---|
-| `/groshyk/` лендинг | ld+json |
+| `/groshyk/` лендинг | английской версии и hreflang: английские privacy, terms и support лежат в ветке `claude/groshyk-legal-en`, английского лендинга нет. ld+json, смарт-баннер App Store и SEO-заголовок с 23.12.2026 ставит `build.py` (ветка `claude/groshyk-promotion` в groshyk-app) |
 | `/freshka/` | всё есть. На support, privacy, terms нет переключателя языков; с украинской privacy/terms нет видимых ссылок на переводы (есть только hreflang); решает владелица |
 | весь сайт | своей страницы `404.html` нет, отдаётся стандартная от GitHub |
 

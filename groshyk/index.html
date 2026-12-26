@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Грошик: бюджет до зарплати для iPhone</title>
+<title>Скільки можна витрачати на день до зарплати: Грошик</title>
 <meta name="description" content="Грошик рахує, скільки можна витратити сьогодні, щоб вистачило до зарплати. Облік витрат, ліміти й обовʼязкові платежі. Для iPhone, без реєстрації.">
 <link rel="icon" href="img/mascot.png">
 <link rel="canonical" href="https://gluponya.tv/groshyk/">
@@ -381,6 +381,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
    Прежний экран с месяцем по дням лежит в sections/_old_s3 */
 .s3 .s3-st{display:flex;flex-direction:column;gap:clamp(28px,4.5vw,44px);container-type:inline-size;
   padding:clamp(48px,7vw,76px) clamp(18px,3.5vw,44px) clamp(26px,3.5vw,40px)}
+.s3 .s3-head .lead{margin:16px 0 0}
 .s3 .s3-chat{display:flex;flex-direction:column;gap:12px}
 .s3 .s3-chat p{margin:0;max-width:none}
 
@@ -1056,7 +1057,10 @@ input,select,textarea{border-color:transparent!important;box-shadow:none!importa
 <section class="scr s3" id="s3">
   <div class="stage v s3-st">
     <span class="mk mk-peek s3-peek" aria-hidden="true"></span>
-    <h2 data-ru="От зарплаты до зарплаты">Від зарплати до зарплати</h2>
+    <div class="s3-head">
+      <h2 data-ru="Сколько тратить в&nbsp;день до зарплаты">Скільки витрачати на&nbsp;день до зарплати</h2>
+      <p class="lead" data-ru="Возьми деньги после всех платежей и&nbsp;раздели на дни до зарплаты. Осталось 11&nbsp;424&nbsp;₴ на&nbsp;21&nbsp;день, значит 544&nbsp;₴ в&nbsp;день">Візьми гроші після всіх платежів і&nbsp;поділи на дні до зарплати. Лишилось 11&nbsp;424&nbsp;₴ на&nbsp;21&nbsp;день, отже 544&nbsp;₴ на&nbsp;день</p>
+    </div>
     <div class="s3-chat" id="s3-chat">
       <div class="s3-g"><img src="img/mascot.png" alt="" width="44" height="44"><p data-ru="Сейчас у&nbsp;тебя <b>544&nbsp;₴</b> в&nbsp;день.<br>Что сегодня?">Зараз у&nbsp;тебе <b>544&nbsp;₴</b> на&nbsp;день.<br>Що сьогодні?</p></div>
       <div class="s3-me"><p class="s3-m s3-slot" id="s3-m"></p></div>

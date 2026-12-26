@@ -219,6 +219,10 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--coral-deep);outline
 .grid img{width:100%;height:100%;object-fit:contain}
 
 /* reviews: live Trustpilot widget once the gluponya.tv profile is claimed, until then a first-review card */
+.faq-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 60px}
+.faq-list h3{font-size:clamp(21px,1.9vw,26px);margin-bottom:10px}
+.faq-list a{color:inherit;text-decoration:underline}
+@media (max-width:760px){.faq-list{grid-template-columns:minmax(0,1fr);gap:28px}}
 .reviews{background:var(--honey)}
 .rv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:70px;align-items:center}
 .rv .head{margin-bottom:0}
@@ -399,6 +403,17 @@ footer .peek{position:absolute;right:6%;bottom:96px;width:150px}
     <div class="seg" id="cats"><button aria-pressed="true" data-k="fv">Fruit and veg</button><button aria-pressed="false" data-k="dairy">Dairy and meat</button><button aria-pressed="false" data-k="ready">Ready meals</button><button aria-pressed="false" data-k="tara">Containers</button></div>
   </div>
   <div class="grid" id="grid"></div>
+</div></section>
+
+<section class="band faq" id="faq"><div class="in">
+  <div class="head"><h2>Questions <em>about Freshka</em></h2></div>
+  <div class="faq-list">
+    <div><h3>What is Freshka?</h3><p>Freshka is an iPhone app that draws your fridge and the food in it. You see what you have at home and what is about to go off, and in the evening it reminds you what to eat first.</p></div>
+    <div><h3>How do I keep track of expiry dates at home?</h3><p>Add food as soon as you get back from the shop: snap the receipt, scan a barcode or pick a drawing from the catalogue. Food on the shelf wilts as its date gets closer.</p></div>
+    <div><h3>Is it free?</h3><p>Barcodes, the catalogue and the shared fridge are free, and so are your first 5 photos. After that, adding from photos and a second fridge come with a subscription.</p></div>
+    <div><h3>Can we share one fridge?</h3><p>Yes. Invite your family or flatmates with a code. Everyone sees what is at home, and everyone gets the reminder.</p></div>
+    <div><h3>Do I need an account?</h3><p>Not to start. You need one for a shared fridge and for photos.</p></div>
+  </div>
 </div></section>
 
 <section class="reviews band" id="reviews"><div class="in rv">

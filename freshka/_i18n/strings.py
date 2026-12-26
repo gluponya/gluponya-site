@@ -33,7 +33,7 @@ META = {
 
 # <title> of the landing: the App Store name of the app in each language (60 characters at most)
 TITLE = {
-    "uk": "Фрешка: холодильник і терміни придатності",
+    "uk": "Додаток для термінів придатності продуктів: Фрешка",
     "en": "Freshka: Fridge &amp; Expiry Date Tracker",
     "de": "Freshka: Kühlschrank &amp; Haltbarkeit im Blick",
     "es": "Freshka: nevera y fechas de caducidad",

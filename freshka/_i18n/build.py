@@ -21,6 +21,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
+from faq import FAQ  # noqa: E402
 from strings import LANGS, META, T, TITLE  # noqa: E402
 from support_strings import S  # noqa: E402
 import legal  # noqa: E402
@@ -84,6 +85,9 @@ def swap(text, old, new, count=None):
 def translate(page, lang):
     i = LANGS.index(lang)
     _, og_locale, tp_locale = META[lang]
+    if "<!--faq-->" not in page:
+        raise SystemExit("questions block markers are not on the page")
+    page = re.sub(r"<!--faq-->\n.*?<!--/faq-->\n\n", lambda _: FAQ.get(lang, ""), page, count=1, flags=re.S)
     page = between(page, FOOT_MARK, foot_block(lang), FOOT_ANCHOR, True)
     page = swap(page, '<html lang="uk">', f'<html lang="{lang}">')
     page = swap(page, 'content="https://gluponya.tv/freshka/og.jpg"', f'content="{url(lang)}og.jpg"')
